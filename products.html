@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Capstone Store — Products</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-modern">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><a href="index.html">Capstone Store</a></div>
+      <nav class="nav">
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart (<span id="cart-badge-2">0</span>)</a>
+      </nav>
+
+      <div class="controls-inline">
+        <select id="themeSelectTop" aria-label="Choose theme">
+          <option value="theme-modern">Modern Clean (A)</option>
+          <option value="theme-dark">Dark Mode (B)</option>
+          <option value="theme-amazon">Amazon-like (C)</option>
+          <option value="theme-flipkart">Flipkart-style (D)</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="search" type="search" placeholder="Search products..." aria-label="Search products">
+      <select id="filterCategory" aria-label="Filter by category">
+        <option value="all">All categories</option>
+        <option value="clothes">Clothes</option>
+        <option value="electronics">Electronics</option>
+        <option value="home">Home Appliances</option>
+        <option value="snacks">Snacks</option>
+      </select>
+
+      <select id="sort" aria-label="Sort products">
+        <option value="default">Sort: Popular</option>
+        <option value="price-asc">Price: Low → High</option>
+        <option value="price-desc">Price: High → Low</option>
+        <option value="rating-desc">Rating: High → Low</option>
+      </select>
+    </section>
+
+    <section id="productGrid" class="product-row" aria-live="polite" role="list"></section>
+
+
+    <div id="noResults" class="muted center hidden">No products found.</div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Capstone Store — polished project</div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

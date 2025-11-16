@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Capstone Store — Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="theme-modern">
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand"><a href="index.html">Capstone Store</a></div>
+      <nav class="nav">
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+      <div class="controls-inline">
+        <select id="themeSelectCart" aria-label="Choose theme">
+          <option value="theme-modern">Modern Clean (A)</option>
+          <option value="theme-dark">Dark Mode (B)</option>
+          <option value="theme-amazon">Amazon-like (C)</option>
+          <option value="theme-flipkart">Flipkart-style (D)</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Your Cart</h1>
+    <div id="cartContainer" class="cart-container">
+      <ul id="cartList" class="cart-list" aria-live="polite"></ul>
+      <div class="cart-summary">
+        <div>Total: <span id="cartTotal">₹0</span></div>
+        <button id="checkoutButton" class="btn">Checkout (demo)</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Capstone Store — cart</div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
